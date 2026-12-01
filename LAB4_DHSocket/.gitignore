@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# Generated Diffie-Hellman exchange files
+data_lab4/
+
+# IDE / editor
+.vs/
+.vscode/
+nbproject/private/
+nbactions.xml
+.idea/
+*.iml
+
+# Compiled class files
+*.class
+
+# Office temp/lock
+~$*
